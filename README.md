@@ -121,8 +121,4 @@ Models are evaluated on a held-out test set (last 15% of data).
 
 ---
 
-## 👤 Author
 
-**Yash Saxena**  
-B.Tech CSE — SRM Institute of Science and Technology  
-[LinkedIn](https://www.linkedin.com/in/yashsaxena-816441321)
